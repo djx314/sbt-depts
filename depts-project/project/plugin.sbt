@@ -38,7 +38,7 @@ VarContext.changePluginVar := "sbt-assembly"
 addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "2.5.0")
 
 VarContext.changePluginVar := "sbt-scoverage"
-addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.4")
+addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.5")
 
 VarContext.changePluginVar := "sbt-github-actions"
 addSbtPlugin("com.github.sbt" % "sbt-github-actions" % "0.32.1")
