@@ -10,7 +10,7 @@ VarContext.changeDeptVar          := "jsoup"
 libraryDependencies += "org.jsoup" % "jsoup" % "1.23.2"
 
 VarContext.changeDeptVar              := "jintellitype"
-libraryDependencies += "com.melloware" % "jintellitype" % "1.5.6"
+libraryDependencies += "com.melloware" % "jintellitype" % "1.6.0"
 
 VarContext.changeDeptVar               := "logback-classic"
 libraryDependencies += "ch.qos.logback" % "logback-classic" % "1.6.3"
